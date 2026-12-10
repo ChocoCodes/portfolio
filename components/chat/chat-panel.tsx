@@ -106,7 +106,7 @@ export const ChatPanel = ({ open, onClose }: ChatPanelProps) => {
 
   return (
     <motion.div
-      className={`fixed bottom-0 right-24 flex flex-col w-84 h-130 border border-accent rounded-lg overflow-hidden bg-surface font-sora ${ open ? 'pointer-events-auto' : 'pointer-events-none'}`}
+      className={`fixed bottom-0 right-24 flex flex-col w-84 h-130 border border-accent rounded-lg overflow-hidden bg-background font-sora ${ open ? 'pointer-events-auto' : 'pointer-events-none'}`}
       initial="closed"
       animate={ open ? "open" : "closed" }
       variants={ chatPanelVariants }

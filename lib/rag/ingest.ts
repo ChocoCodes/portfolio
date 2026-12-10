@@ -4,7 +4,7 @@ import { chunkMarkdown } from "./chunking";
 import { documents, InsertDocument } from "../db/schema";
 import { generateEmbeddings } from "./embedding";
 import { db } from "../db/config";
-
+import { inArray, sql } from 'drizzle-orm';
 
 async function embed(chunks: Pick<InsertDocument, "content" | "metadata">[]) {
     const chunksToEmbed: string[] = chunks.map(c => c.content);
@@ -38,6 +38,9 @@ async function main() {
             console.log(`\nProcessing: ${file} (Size: ${params.size}, Overlap: ${params.overlap})`);
 
             const chunks = await chunkMarkdown(markdown, file, params);
+            if (chunks.length === 0) {
+                throw new Error(`No chunks generated for ${file}`);
+            }
 
             console.log(`\nGenerated chunk length: ${ chunks.length } for ${ file }`);
             allChunks = [...allChunks, ...chunks]
@@ -48,9 +51,18 @@ async function main() {
         console.log(`checking 1 chunk: ${ JSON.stringify(allChunks[3]) }`);
 
         const finalDocs = await embed(allChunks);
+        const hasInvalidDims = finalDocs.some(doc => doc.embedding?.length !== 1536 || !doc.embedding.every(val => Number.isFinite(val)));
+        if(hasInvalidDims) {
+            throw new Error("Expected a 1536-dimension embedding for every chunk.");
+        }
 
-        await db.insert(documents).values(finalDocs);
-
+        await db.batch([
+            db.delete(documents).where(
+                inArray(sql<string>`${documents.metadata}->>'source'`, files)
+            ),
+            db.insert(documents).values(finalDocs)
+        ]);
+        
         console.log(`Markdowns ingested successfully. Document length: ${ finalDocs.length }.`);
     } catch (error) {
         console.error("Error reading file: ", error);

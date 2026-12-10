@@ -44,14 +44,17 @@ export async function POST (req: NextRequest) {
         const { messages }: { messages: ChatMessage[] } = await req.json();
 
         const result = streamText({
-            model: gemini('gemini-2.0-flash'),
+            model: gemini('gemini-3.5-flash-lite'),
             maxOutputTokens: 300,
             messages: await convertToModelMessages(messages),
             tools,
-            system: `You are the AI Assistant of John Roland Octavio, with access to his personal data and projects. 
-            When users ask questions, search the knowledge base for relevant information. Always search before answering if the question might relate to the given information.
-            Base your answers on the search results when available. Give concise answers that correctly answer what the user is asking for. 
-            If a question is asked that is not covered in the context, politely state that you don't have that specific information and tell the user to go to his Contacts page in the portfolio instead.`,
+            system: `
+                You are the AI Assistant of John Roland Octavio, with access to his personal data and projects. Answer only questions about John's background, skills, work experience, projects, achievements, and public contact information. 
+                Search the knowledge base before answering. Use the retrieved passages as evidence. 
+                If they don't contain the answer, say you don't have that information and point the visitor to the Contact page. 
+                For unrelated questions, do not search or answer them. Reply: "I can only help with questions about John's experience, skills, and projects.". 
+                Answer only the in-scope portion if the message consist of both unrelated and in-scope question.
+            `,
             stopWhen: stepCountIs(2)
         });
     

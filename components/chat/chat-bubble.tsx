@@ -18,7 +18,8 @@ export const ChatBubble = () => {
     
     return (
         <>
-            {/*  isOpen && <ChatPanel open={ isOpen } onClose={ toggleChat } />  */}
+            {/*   */}
+            { isOpen && <ChatPanel open={isOpen} onClose={toggleChat} /> }
             <button 
                 className="pointer-events-auto inline-flex gap-2 items-center justify-center hover:cursor-pointer text-accent font-manrope font-medium rounded-full"
                 onClick={ toggleChat }

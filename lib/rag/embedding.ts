@@ -1,12 +1,12 @@
 import { embed, embedMany } from "ai";
+import { model, providerOpts } from "../models";
 
 // Query to embedding
 export async function generateEmbedding(text: string) {
-    const input = text.replace("\n", " ");
-
     const { embedding } = await embed({
-        model: "text-embedding-3-small",
-        value: input,
+        model,
+        value: `task: question answering | query: ${text}`,
+        providerOptions: providerOpts,
     });
 
     return embedding;
@@ -14,11 +14,10 @@ export async function generateEmbedding(text: string) {
 
 // Documents/Chunks to embedding
 export async function generateEmbeddings(texts: string[]) {
-    const inputs = texts.map(text => text.replace("\n", " "));
-
     const { embeddings } = await embedMany({
-        model: "text-embedding-3-small",
-        values: inputs,
+        model,
+        values: texts.map(text => `title: none | text: ${text}`),
+        providerOptions: providerOpts
     });
 
     return embeddings;

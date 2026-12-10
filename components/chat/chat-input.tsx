@@ -11,9 +11,9 @@ interface ChatInputProps {
 }
 
 const PLACEHOLDERS = [
-    "Are you open to work?",
-    "Tell me about your projects",
-    "What are your tech stacks?"
+    "What projects have you built?",
+    "Can you tell me about yourself?",
+    "What technologies do you work with?"
 ];
 
 const MAX_CHAR = 500;
@@ -72,7 +72,7 @@ export const ChatInput = ({ onSend, status }: ChatInputProps ) => {
                     placeholder={ placeholder }
                 />
                 <button 
-                    className={`${isStreaming ? 'bg-accent/85' : ''} w-12 h-10 bg-accent text-xl p-2 rounded-lg hover:bg-accent/85 hover:cursor-pointer flex items-center justify-center`}
+                    className={`${isStreaming ? 'bg-accent/85' : ''} text-background w-12 h-10 bg-accent text-xl p-2 rounded-lg hover:bg-accent-dark hover:cursor-pointer flex items-center justify-center`}
                     onClick={ handleSend }
                     disabled={ isStreaming }
                 >

@@ -1,7 +1,7 @@
 import { Hero } from '@/components/hero/_components';
 
 export const metadata = {
-  title: "Home",
+  title: "Home | John Octavio",
   description: "Home Page of John Octavio's Personal Portfolio",
   openGraph: {
     title: "John Roland Octavio's Portfolio",
