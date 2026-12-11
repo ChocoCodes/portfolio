@@ -24,7 +24,7 @@ export const SocialIcon = ({ name, link, contact, icon: Icon, borderedIcons, ext
             href={ link } 
             target={ name !== 'Email' ? "_blank" : '_self' } 
             aria-label={ name }
-            className={`${ borderedIcons ? 'border border-transparent group hover:text-accent hover:scale-105 rounded-full px-6 hover:border-accent transition-transform duration-300 ease-out' : '' } ${ extendedClass } flex items-center gap-2`}
+            className={`${ borderedIcons ? 'border border-transparent group hover:text-accent hover:scale-105 rounded-full px-2 hover:border-accent transition-transform duration-300 ease-out' : '' } ${ extendedClass } flex items-center gap-2`}
             rel="noopener noreferrer"
         >
             <Icon className={`${ iconSize } text-center shrink-0`} />
@@ -37,14 +37,18 @@ export const SocialIcon = ({ name, link, contact, icon: Icon, borderedIcons, ext
 
 export const SocialLinks = ({ borderedIcons = true }: SocialLinksProps) => {
     return (
-        <div className="flex gap-2 md:gap-3 items-center">
+        <div className={`flex items-center ${borderedIcons ? 'gap-2 md:gap-3' : 'gap-1'}`}>
             {SOCIALS.filter(social => social.name !== 'Discord').map((social, i) => (
                 <SocialIcon 
                     key={ i } 
                     { ...social }
                     borderedIcons={ borderedIcons } 
-                    extendedClass='min-w-5 h-5 md:min-w-10 md:h-10' 
-                    iconSize='md:w-6 md:h-6'
+                    extendedClass={
+                        borderedIcons
+                            ? 'min-w-5 h-5 md:min-w-10 md:h-10'
+                            : 'size-11 justify-center rounded-md hover:text-accent'
+                    }
+                    iconSize="size-5 md:size-6"
                 />
             ))}
         </div>

@@ -25,11 +25,10 @@ import {
 } from "react-icons/si";
 
 export const NAV_ITEMS = [
-    { title: 'Home', link: '/' },
-    { title: 'About', link: '/about' },
-    { title: 'Projects', link: '/projects' },
-    { title: 'Certificates', link: '/certificates'},
-    { title: 'Contact', link: '/contact' }
+    { title: 'home', link: '/' },
+    { title: 'about', link: '/about' },
+    { title: 'projects', link: '/projects' },
+    { title: 'contact', link: '/contact' }
 ];
 
 export const TECH_STACK: TechStack[] = [

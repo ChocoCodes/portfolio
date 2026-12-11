@@ -3,9 +3,9 @@
 :root {
   --background: #F8FAFC;
   --text-primary: #1E293B;
-  --text-secondary: #4B5563;
-  --accent-color: #2563EB;
-  --accent-dark-color: #2259ce;
+  --text-secondary: #64748B;
+  --accent-color: #007F5C;
+  --accent-dark-color: #00664a;
   --surface-color: #334155;
   --dot: #E0E6EC;
   --green: #00A97A;
@@ -26,7 +26,7 @@
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: #334155 transparent;
+  scrollbar-color: var(--color-surface) transparent;
 }
 
 .infinite-dots {
@@ -38,21 +38,6 @@
   display: none;
 }
 
-@keyframes marquee {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-100%); }
-}
-
-.animate-marquee {
-  animation-name: marquee;
-  animation-iteration-count: infinite;
-  animation-timing-function: linear;
-}
-
-.marquee-container:hover .animate-marquee {
-  animation-play-state: paused;
-}
-
 @keyframes placeholderFade {
   from { opacity: 0; }
   to { opacity: 1; }
@@ -60,4 +45,9 @@
 
 .animate-placeholder::placeholder {
   animation: placeholderFade 0.5s ease-in-out;
+}
+
+.page-container {
+  width: min(80rem, calc(100% - 2rem));
+  margin-inline: auto;
 }
