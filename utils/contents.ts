@@ -104,6 +104,7 @@ export const PROJECTS: Project[] = [
         demoLink: 'https://drive.google.com/file/d/1Lb4phBVMrkMTJINqEg1nGVSGsVpiLCPc/view?usp=sharing',
         competition: 'Google APAC Solution Challenge 2025',
         imgPath: '/img/projects/rvs-dental.png',
+        isFeatured: true,
         tags: TECH_STACK.filter(t => (
             ['Laravel', 'TailwindCSS', 'MySQL'].includes(t.name)
         ))
@@ -156,6 +157,8 @@ export const PROJECTS: Project[] = [
         ]
     } 
 ];
+
+export const FEATURED_PROJECTS = PROJECTS.filter(project => project.isFeatured).slice(0, 3);
 
 export const FEATURES: Feature[] = [
     { 

@@ -1,4 +1,8 @@
-import { Hero } from '@/components/hero/_components';
+import { 
+  Hero, 
+  AboutPreview,
+  ProjectsPreview
+} from '@/components/hero/_components';
 
 export const metadata = {
   title: "Home | John Octavio",
@@ -6,7 +10,7 @@ export const metadata = {
   openGraph: {
     title: "John Roland Octavio's Portfolio",
     description: "CS Student, Chief Technology Officer, Software Developer",
-    url: "https://johnrlnd.dev",
+    url: "https://portfolio-three-wine-ld8h3s7255.vercel.app",
     type: "website",
     siteName: "John Octavio's Portfolio Website"
   },
@@ -30,6 +34,8 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <AboutPreview />
+      <ProjectsPreview />
     </>
   );
 }

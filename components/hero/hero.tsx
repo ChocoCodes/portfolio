@@ -1,46 +1,54 @@
 "use client";
 
-import Image from 'next/image';
-import { GrLocationPin } from "react-icons/gr";
-import { CTA } from './cta';
-import { FaDownload } from "react-icons/fa6";
-import { HiOutlineArrowNarrowRight } from "react-icons/hi";
-import { StaggerWrapper } from "../stagger-wrapper";
+import Link from 'next/link';
+import { FiArrowUpRight } from 'react-icons/fi';
+import { GrLocationPin } from 'react-icons/gr';
+import { StaggerWrapper } from '../stagger-wrapper';
 
 export const Hero = () => {
     return (
-        <StaggerWrapper delay={ 0.2 }
-            className="flex flex-col items-center my-auto text-center w-4/5 lg:w-3/5 gap-3 mx-auto p-4 md:py-6 md:px-8"
+        <StaggerWrapper 
+            delay={ 0.2 }
+            className="flex w-full flex-col gap-8 py-8 font-sora md:gap-12 md:py-14"
         >
-            <div className="flex flex-col gap-2 justify-between items-center">
-                <div className="flex gap-4 items-center">
-                    <div className="w-10 h-10 md:w-13 md:h-13 relative">
-                        <Image src='/img/profile-octavio.jpg' alt="Image of John Octavio" fill className='object-cover rounded-sm'/>
-                    </div>
-                    <p className='font-sora font-medium md:text-2xl lg:text-3xl text-default'>John Roland Octavio</p>
+            <div className="grid items-center gap-6 md:grid-cols-[3fr_2fr] md:gap-10">
+                {/* Hero Text */}
+                <div className="space-y-4">
+                    <p className="flex items-center gap-2 text-lg text-accent">
+                        <GrLocationPin aria-hidden='true' />
+                        based in bacolod, philippines
+                    </p>
+                    <p className="max-w-[15ch] text-3xl leading-tight text-default sm:text-4xl lg:text-6xl">
+                        i build clean, practical, and effective solutions.
+                    </p>
+                    <p className="max-w-[38ch] font-sora text-sm italic text-secondary md:text-lg">
+                        former chief technology officer and web development lead @ google developer groups on campus - usls
+                    </p>
                 </div>
-                <p className='font-manrope text-sm lg:text-xl'>Third Year CS Student @ USLS - Bacolod</p>
+                {/* LEGO Brick Render */}
+                <div className="grid aspect-10/9 w-full place-items-center bg-secondary/30 p-4 text-center text-sm text-default">
+                    LEGO brick container
+                </div>
             </div>
-            <p className="inline-flex gap-1 text-sm lg:text-lg items-center font-manrope text-secondary font-medium"> <GrLocationPin /> Bacolod City, Philippines</p>
-            <p className="w-full text-xs lg:text-xl text-default">
-                I build clean, practical, and effective solutions. 
-                Served as the <span className="font-semibold text-accent">Chief Technology Officer</span> and <span className="font-semibold text-accent">Web Development Lead</span> of  
-                <span className="italic"> Google Developer Groups on Campus-USLS</span>.
-            </p>
-            <div className="flex gap-6 md:gap-12 items-center mt-5">
-                <CTA 
-                    className='border border-accent text-accent hover:text-background hover:bg-accent transition-colors duration-200' 
-                    icon={ FaDownload } 
-                    text='Resume' 
-                    link='https://drive.google.com/file/d/12EbIlUpfu2aTAmbET2aNv7Bkwe7JloAr/view?usp=sharing'
-                />
-                <CTA 
-                    className='bg-accent text-background border-0 hover:bg-accent-dark transition-colors duration-300' 
-                    icon={ HiOutlineArrowNarrowRight } 
-                    text='My Works' 
-                    link='/projects'
-                    toSelf={ true }
-                />
+            {/* Quick Links */}
+            <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+                <h1 className="text-5xl font-semibold leading-none text-default sm:text-6xl lg:text-8xl">
+                    john roland
+                    <span className="block text-accent">octavio</span>
+                </h1>
+                <div className="flex flex-wrap gap-x-5 gap-y-2 sm:flex-col text-3xl sm:items-end">
+                    <Link href='/projects' className='inline-flex items-center gap-2 hover:text-accent'>
+                        my works <FiArrowUpRight aria-hidden='true' />
+                    </Link>
+                    <a 
+                        href="https://drive.google.com/file/d/12EbIlUpfu2aTAmbET2aNv7Bkwe7JloAr/view?usp=sharing"
+                        target='_blank'
+                        rel='noopener noreferrer'
+                        className='inline-flex items-center gap-2 hover:text-accent'
+                    >
+                        resume <FiArrowUpRight aria-hidden='true' />
+                    </a>
+                </div>
             </div>
         </StaggerWrapper>
     )

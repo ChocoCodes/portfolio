@@ -29,6 +29,10 @@
   scrollbar-color: var(--color-surface) transparent;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 .infinite-dots {
   background-image: radial-gradient(var(--color-dots) 1.55px, transparent 1.55px);
   background-size: 20px 20px;
