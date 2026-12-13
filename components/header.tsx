@@ -112,9 +112,10 @@ export const Header = () => {
             {/* Mobile NavBar */}
             <div id="mobile-navigation" hidden={!isMenuOpen} className='md:hidden'>
                 <NavBar 
-                    navClass='mt-3 border-t border-default/15 pt-2' 
+                    navClass='border-b border-default/15' 
                     listClass='flex flex-col gap-1 text-sm text-center'
                     initial="closed" 
+                    animate={isMenuOpen ? "open" : "closed"}
                     onNavigate={() => setIsMenuOpen(false)}
                 />
             </div>
