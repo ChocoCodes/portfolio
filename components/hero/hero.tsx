@@ -9,7 +9,7 @@ export const Hero = () => {
     return (
         <StaggerWrapper 
             delay={ 0.2 }
-            className="flex w-full flex-col gap-8 py-8 font-sora md:gap-12 md:py-14"
+            className="flex w-full flex-col gap-8 py-6 font-sora md:gap-12"
         >
             <div className="grid items-center gap-6 md:grid-cols-[3fr_2fr] md:gap-10">
                 {/* Hero Text */}
