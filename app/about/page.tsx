@@ -14,7 +14,7 @@ export const metadata = {
 export default function About() {
   return (
     <>
-      <section className="flex flex-col gap-8 md:gap-14 w-full font-manrope">
+      <section className="flex flex-col gap-8 md:gap-20 w-full font-manrope">
         <Introduction />
         <TechStackSection />
         <Tabs />

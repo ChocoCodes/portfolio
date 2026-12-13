@@ -24,7 +24,7 @@ export const SocialIcon = ({ name, link, contact, icon: Icon, borderedIcons, ext
             href={ link } 
             target={ name !== 'Email' ? "_blank" : '_self' } 
             aria-label={ name }
-            className={`${ borderedIcons ? 'border border-transparent group hover:text-accent hover:scale-105 rounded-full px-2 hover:border-accent transition-transform duration-300 ease-out' : '' } ${ extendedClass } flex items-center gap-2`}
+            className={`${ borderedIcons ? 'border border-transparent group hover:text-accent hover:scale-105 rounded-md px-2 hover:border-accent transition-transform duration-300 ease-out' : '' } ${ extendedClass } flex items-center gap-2`}
             rel="noopener noreferrer"
         >
             <Icon className={`${ iconSize } text-center shrink-0`} />
