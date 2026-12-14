@@ -12,11 +12,11 @@ export const CertificateCard = ({ title, path, id, obtainedOn }: Certificate) =>
                     className="object-cover rounded-lg hover:scale-105 transition-transform duration-200"
                 />
             </div>
-            <div className="flex justify-between items-center px-1">
-                <p className='text-[10px] md:text-xl font-medium font-sora'>{ title }</p>
+            <div className="flex flex-col justify-between items-start gap-1">
                 { obtainedOn && <p className='text-secondary text-[10px] md:text-base'>{ obtainedOn }</p> }
+                <p className='text-[10px] md:text-lg font-medium font-sora'>{ title }</p>
+                { id && <p className="italic text-secondary text-[10px] md:text-base">{ id }</p> }
             </div>
-            { id && <p className="italic text-secondary text-[10px] md:text-base -mt-3 px-1">{ id }</p> }
         </div>
     )
 }

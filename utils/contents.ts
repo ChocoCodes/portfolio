@@ -6,8 +6,10 @@ import {
     Project, 
     Feature, 
     TechStack, 
-    Certificate
+    Certificate,
+    BackgroundInfo
 } from './types';
+
 import { 
     SiDiscord,
     SiReact, 
@@ -179,48 +181,165 @@ export const FEATURES: Feature[] = [
 
 export const CERTS: Certificate[] = [
     { 
+        title: 'Test of Practical Competency in IT - Level 3', 
+        path: '/img/certificates/topcit.png', 
+        id: 'TL2603000386',
+        obtainedOn: 'Sep 2026'
+    },
+    { 
         title: 'Harvard CS50x: Introduction to CS', 
         path: '/img/certificates/cs50x-2025.png', 
         id: 'b2d6aa5d-aed9-4535-8b9a-ef829c201d66',
-        obtainedOn: 'November 26, 2025'
+        obtainedOn: 'Nov 26, 2025'
     },
     { 
         title: 'APAC Solution Challenge 2025', 
         path: '/img/certificates/solcha.png', 
         id: '2025H2S03ASC-P00083',
-        obtainedOn: 'July 10, 2025'
+        obtainedOn: 'Jul 2025'
     },
     { 
         title: 'Python Data Associate', 
         path: '/img/certificates/python-data-associate.png',
-        obtainedOn: 'September 20, 2024' 
+        obtainedOn: 'Sep 2024' 
     },
     { 
         title: 'SQL Associate', 
         path: '/img/certificates/sql-associate.png',
-        obtainedOn: 'December 27, 2024' 
+        obtainedOn: 'Dec 2024' 
     },
     { 
         title: 'Scrimba: Advanced JavaScript', 
         path: '/img/certificates/advanced-js.png',
-        obtainedOn: 'January 27, 2025'        
+        obtainedOn: 'Jan 2025'        
     },
     { 
         title: 'Scrimba: Tailwind CSS', 
         path: '/img/certificates/tailwind.png',
-        obtainedOn: 'January 18, 2025'  
+        obtainedOn: 'Jan 2025'  
     },
     { 
         title: 'Scrimba: TypeScript', 
         path: '/img/certificates/typescript.png',
-        obtainedOn: 'January 3, 2025'  
+        obtainedOn: 'Jan 2025'  
     },
 ]
 
-export const PROFESSIONAL_DETAILS = [
-    { domain: 'experience', title: 'Chief Technology Officer', name: 'Byte Me!', duration: 'Oct 2025 - Nov 2025' },
-    { domain: 'experience', title: 'Chief Technology Officer', name: 'Google Developer Groups on Campus - USLS', duration: 'Oct 2024 - May 2026' },
-    { domain: 'experience', title: 'Web Development Lead', name: 'Google Developer Groups on Campus - USLS', duration: 'Aug 2024 - Oct 2024' },
-    { domain: 'education', title: 'University of St. La Salle - Bacolod', name: 'Bachelor of Science in Computer Science Major in Game Development', duration: 'Aug 2023 - Jun 2027' },
-    { domain: 'education', title: 'University of Negros Occidental-Recoletos', name: 'STEM - Engineering and Information Technology', duration: 'June 2021 - May 2023' },
-]
+export const PROFESSIONAL_DETAILS: BackgroundInfo[] = [
+    {
+        domain: 'experience',
+        organization: 'University of St. La Salle',
+        location: 'Bacolod City, Philippines',
+        logoUrl: '/img/organizations/usls.jpg',
+        positions: [
+            {
+                title: 'Student Researcher – Computer Vision & Edge AI',
+                startDate: '2026-01',
+                endDate: '2026-09',
+                contributions: [
+                    'Conducted comparative evaluations of ArcFace, FaceNet, and SFace through independence testing, selecting SFace for the LS-Face hybrid facial recognition cascade.',
+                    'Integrated, deployed, and benchmarked LS-Face on Raspberry Pi 5, achieving 134.85 ms mean latency and 6.95 FPS.',
+                    'First-authored and presented Smart Gate: An Edge-Based Facial Recognition System Using LS-Face at IW-FCV 2026 in Tokushima, Japan, demonstrating a 15.48% reduction in recognition-stage latency while maintaining 88.36% accuracy.'
+                ]
+            }
+        ]
+    },
+    {
+        domain: 'experience',
+        organization: 'Green Module Systems',
+        location: 'Bacolod City, Philippines',
+        logoUrl: '/img/organizations/gms.jpg',
+        positions: [
+            {
+                title: 'Web Developer Intern',
+                startDate: '2026-05',
+                endDate: '2026-06',
+                contributions: [
+                    'Developed 7 of 9 core modules for a Barangay Management Information System using React, Inertia.js, Laravel, MySQL, and TypeScript.',
+                    'Implemented Excel exports and audit logging to improve reporting, traceability, and administrative accountability.',
+                    'Participated in code reviews and contributed to technical documentation under the guidance of senior developers.'
+                ]
+            }
+        ]
+    },
+    {
+        domain: 'experience',
+        organization: 'ByteMe!',
+        location: 'Bacolod City, Philippines',
+        logoUrl: '/img/organizations/byteme.jpg',
+        positions: [
+            {
+                title: 'Chief Technology Officer – Student Startup',
+                startDate: '2025-11',
+                endDate: '2026-05',
+                contributions: [
+                    'Led the technical direction of eSkolar, an AI-powered platform centralizing scholarship discovery, applications, and management.',
+                    'Designed and developed technical solutions for AI-assisted scholarship matching, applicant screening, and application tracking.',
+                    'Achieved National Finalist recognition at NextGenPH (top 10 of 400+ entries) and Wildcard Finalist recognition at Disruptor X 2026 (top 10 of 300+ entries).'
+                ]
+            }
+        ]
+    },
+    {
+        domain: 'experience',
+        organization: 'Google Developer Groups on Campus – USLS',
+        location: 'Bacolod City, Philippines',
+        logoUrl: '/img/organizations/gdgusls.jpg',
+        positions: [
+            {
+                title: 'Chief Technology Officer',
+                startDate: '2024-10',
+                endDate: '2026-05',
+                contributions: [
+                    'Led the technology department, coordinating work across 50+ student officers and overseeing four departmental projects.',
+                    'Spearheaded the organization of the Build with AI workshop in partnership with Algorithmics, enabling 30+ students to develop AI-powered chatbots using Google Cloud Platform and Gemini.',
+                    'Received the Developer of the Year award at the Google Awards 2025.'
+                ]
+            },
+            {
+                title: 'Web Development Lead',
+                startDate: '2024-08',
+                endDate: '2024-10',
+                contributions: [
+                    'Co-led a five-member web development team responsible for the development, deployment, and technical support of the University’s Club Fair and LaSallian Week websites.',
+                    'Automated Google Drive uploads using Python, Watchdog, and the Google Drive API, facilitating the distribution of 500+ event photos over three days.'
+                ]
+            }
+        ]
+    },
+    {
+        domain: 'education',
+        organization: 'University of St. La Salle',
+        location: 'Bacolod City, Philippines',
+        logoUrl: '/img/organizations/usls.jpg',
+        positions: [
+            {
+                title: 'Bachelor of Science in Computer Science',
+                startDate: '2023-08',
+                endDate: '2027-05',
+                contributions: [
+                    'Major in Game Development, CGPA: 1.30',
+                    'Relevant Courseworks: Data Structures & Algorithms, Software Engineering, Web Development, Artificial Intelligence, Computer Vision',
+                    '8x Dean’s Lister'
+                ]
+            }
+        ]
+    },
+    {
+        domain: 'education',
+        organization: 'University of Negros Occidental-Recoletos',
+        location: 'Bacolod City, Philippines',
+        logoUrl: '/img/organizations/unor.jpg',
+        positions: [
+            {
+                title: 'STEM – Engineering and Information Technology',
+                startDate: '2021-06',
+                endDate: '2023-05',
+                contributions: [
+                    'Second Honors, Grade: 94%',
+                    "UNO-R Rams Men's Basketball Team"
+                ]
+            }
+        ]
+    }
+];

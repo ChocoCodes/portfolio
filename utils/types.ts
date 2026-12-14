@@ -1,6 +1,7 @@
 import { IconType } from "react-icons";
 
 export type ProjectTag = string | TechStack;
+export type Background = "experience" | "education"; 
 
 export type Project = {
     name: string;
@@ -38,4 +39,19 @@ export interface Message {
     id: string;
     sender: "John O." | "me";
     message: string;
+}
+
+export interface Position {
+    title: string;
+    startDate: string;
+    endDate: string | null;
+    contributions?: string[];
+}
+
+export interface BackgroundInfo {
+    domain: Background;
+    organization: string;
+    location: string;
+    logoUrl?: string;
+    positions: Position[];
 }
