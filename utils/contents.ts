@@ -92,7 +92,12 @@ export const PROJECTS: Project[] = [
             ...TECH_STACK.filter(t => (
                 ['Next.js', 'Google Cloud Platform', 'Gemini AI', 'FastAPI', 'ONNX Runtime', 'Vercel'].includes(t.name)
             ))
-        ] 
+        ],
+        highlights: [
+            'Fine-tuned ResNet50V2 across 10 skin lesion categories, achieving 85.27% accuracy and 83.25% macro F1 on an independent test set of 224 images.',
+            'Built a two-stage U-Net and ResNet50V2 inference pipeline in FastAPI and reduced model size from 300 MB to 90 MB using ONNX.',
+            'Implemented expert-guided safeguards for LLM-generated explanations, including domain scoping and confidence gating.',
+        ]
     },
     { 
         name: 'eSkolar', 
@@ -109,6 +114,11 @@ export const PROJECTS: Project[] = [
             )),
             "RAG",
             "AI",
+        ],
+        highlights: [
+            'Led technical development of a student-facing scholarship prototype with profiles, discovery, matching, and application tracking using demo data.',
+            'Combined CHED 2019 eligibility scoring with semantic profile matching and built a RAG chatbot using USLS scholarship data.',
+            'Earned National Finalist recognition at NextGenPH (top 10 of 400+ entries) and Wildcard Finalist recognition at Disruptor X 2026 (top 10 of 300+ entries).',
         ]
     },
     { 
@@ -136,7 +146,12 @@ export const PROJECTS: Project[] = [
         imgPath: '/img/projects/bantala.png',
         tags: TECH_STACK.filter(t => (
             ['Next.js', 'Firebase', 'TypeScript', 'Python'].includes(t.name)
-        ))
+        )),
+        highlights: [
+            'Built a disaster preparedness prototype for communities near Mount Kanlaon, with a crowdsourced bulletin, an interactive evacuation map, and a RAG-assisted chatbot.',
+            'Integrated more than 1,000 historical records from DOST-PHIVOLCS and NDRRMC reports spanning 2021–2025.',
+            'Used the Maps JavaScript and Places APIs to show nearby evacuation centers outside the 6 km danger-zone boundary used in the prototype.',
+        ]
     },
     { 
         name: 'RVS Dental', 

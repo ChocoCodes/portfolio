@@ -13,6 +13,7 @@ export type Project = {
     isFeatured?: boolean;
     competition?: string;
     tags?: ProjectTag[];
+    highlights?: string[];
 }
 
 export type Feature = {

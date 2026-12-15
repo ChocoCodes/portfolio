@@ -56,7 +56,7 @@ export const ProjectsSection = () => {
                 </StaggerWrapper>
 
                 <StaggerWrapper delay={0.25}>
-                    <FeaturedProjectsGrid projects={FEATURED_PROJECTS} />
+                    <FeaturedProjectsGrid projects={FEATURED_PROJECTS} showDetails />
                 </StaggerWrapper>
 
                 <StaggerWrapper delay={0.4}>

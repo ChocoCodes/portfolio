@@ -13,7 +13,9 @@ interface ProjectCardProps {
     demoLink?: string;
     imgPath?: string;
     competition?: string;
-    tags?: ProjectTag[]
+    tags?: ProjectTag[];
+    highlights?: string[];
+    showDetails?: boolean;
 }
 
 export const ProjectCard = ({
@@ -23,12 +25,15 @@ export const ProjectCard = ({
     demoLink,
     imgPath = "",
     competition,
-    tags
+    highlights = [],
+    tags,
+    showDetails = false
 }: ProjectCardProps) => {
     const links = [
         githubLink ? { href: githubLink, icon: 'github' } : null,
         demoLink ? { href: demoLink, icon: 'external' } : null,
     ];
+
     return (
         <div className="flex flex-col text-default gap-3">
             <div className="relative aspect-video rounded-lg overflow-hidden border border-default/25 shadow-md hover:shadow-lg">
@@ -64,6 +69,13 @@ export const ProjectCard = ({
                     )
                 )}
             </div>
+            {(showDetails && highlights.length > 0) && (
+                <ul className="list-disc space-y-1.5 pl-5 font-manrope text-sm leading-relaxed text-secondary">
+                    {highlights.map(highlight => (
+                        <li key={highlight}>{highlight}</li>
+                    ))}
+                </ul>
+            )}
         </div>
     )
 }
