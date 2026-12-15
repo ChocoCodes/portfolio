@@ -94,9 +94,9 @@ export const ResearchPapersSection = () => (
                                     href={url}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="inline-flex w-fit items-center gap-1 font-sora text-sm text-accent hover:underline"
+                                    className="group inline-flex w-fit items-center gap-1 font-sora text-sm text-accent hover:underline"
                                 >
-                                    View paper <FiArrowUpRight aria-hidden="true" />
+                                    View paper <FiArrowUpRight aria-hidden='true' className='className="motion-safe:transition-transform motion-safe:duration-200 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5 motion-safe:group-focus-visible:translate-x-0.5 motion-safe:group-focus-visible:-translate-y-0.5' />
                                 </a>
                             )}
                         </li>

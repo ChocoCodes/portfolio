@@ -26,9 +26,9 @@ export const Footer = () => {
             </div>
 
             <div className="flex flex-col items-start gap-2 sm:items-end">
-                <a href="#top" className="inline-flex items-center gap-2 text-sm text-accent hover:underline">
+                <a href="#top" className="group inline-flex items-center gap-2 text-sm text-accent hover:underline">
                     back to top
-                    <FiArrowUp aria-hidden="true" />
+                    <FiArrowUp aria-hidden="true" className="motion-safe:transition-transform motion-safe:duration-200 motion-safe:group-hover:-translate-y-0.5 motion-safe:group-focus-visible:-translate-y-0.5" />
                 </a>
                 <SocialLinks borderedIcons={false} />
             </div>

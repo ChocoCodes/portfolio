@@ -15,9 +15,9 @@ export const ProjectsPreview = () => {
                 </h2>
                 <Link
                     href='/projects'
-                    className='inline-flex items-center gap-2 font-sora text-secondary text-2xl hover:text-accent'
+                    className='group inline-flex items-center gap-2 font-sora text-secondary text-2xl hover:text-accent'
                 >
-                    view all <FiArrowUpRight aria-hidden="true" />
+                    view all <FiArrowUpRight aria-hidden='true' className='className="motion-safe:transition-transform motion-safe:duration-200 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5 motion-safe:group-focus-visible:translate-x-0.5 motion-safe:group-focus-visible:-translate-y-0.5' />
                 </Link>
             </StaggerWrapper>
             <StaggerWrapper delay={0.25}>

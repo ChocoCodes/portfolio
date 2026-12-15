@@ -31,9 +31,9 @@ export const AboutPreview = () => {
                     <Link 
                         href='/about'
                         aria-label="More about me"
-                        className='inline-flex items-center text-2xl gap-1 font-sora leading-none text-accent hover:underline'
+                        className='group inline-flex items-center text-2xl gap-1 font-sora leading-none text-accent hover:underline'
                     >
-                        more <FiArrowUpRight aria-hidden='true' />
+                        more <FiArrowUpRight aria-hidden='true' className='className="motion-safe:transition-transform motion-safe:duration-200 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5 motion-safe:group-focus-visible:translate-x-0.5 motion-safe:group-focus-visible:-translate-y-0.5' />
                     </Link>
                 </div>
             </StaggerWrapper>

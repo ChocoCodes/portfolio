@@ -35,7 +35,8 @@ import {
     SiFastapi,
     SiPostgresql,
     SiGit,
-    SiFlask 
+    SiFlask,
+    SiDocker
 } from "react-icons/si";
 
 export const NAV_ITEMS = [
@@ -63,6 +64,7 @@ export const TECH_STACK: TechStack[] = [
     { icon: SiPhp, name: 'PHP', type: "language" },
     { icon: SiLaravel, name: 'Laravel', type: "framework" },
     { icon: SiGooglecloud, name: 'Google Cloud Platform', type: 'tool' },
+    { icon: SiDocker, name: 'Docker', type: 'tool' },
     { icon: SiGit, name: 'Git', type: 'tool' },
     { icon: SiNumpy, name: 'Numpy', type: 'ai & data science' },
     { icon: SiTensorflow, name: 'Tensorflow', type: 'ai & data science' },
@@ -90,7 +92,7 @@ export const PROJECTS: Project[] = [
         imgPath: '/img/projects/dermasight.png',
         tags: [
             ...TECH_STACK.filter(t => (
-                ['Next.js', 'Google Cloud Platform', 'Gemini AI', 'FastAPI', 'ONNX Runtime', 'Vercel'].includes(t.name)
+                ['Next.js', 'Google Cloud Platform', 'Gemini AI', 'FastAPI', 'ONNX Runtime', 'Vercel', 'Docker'].includes(t.name)
             ))
         ],
         highlights: [
@@ -107,7 +109,7 @@ export const PROJECTS: Project[] = [
         demoLink: 'https://drive.google.com/file/d/1QrwFCAgyd5lCa1kblCC9X1f-2Bm_GMco/view?usp=sharing', 
         isFeatured: true,
         competition: 'NextGenPH',
-        imgPath: '/img/projects/eSkolar.png',
+        imgPath: '/img/projects/eskolar.png',
         tags: [
             ...TECH_STACK.filter(t => (
                 ['Next.js', 'TypeScript', 'Supabase'].includes(t.name)
