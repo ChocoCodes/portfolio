@@ -21,7 +21,7 @@ export const AboutPreview = () => {
                     LEGO brick container
                 </div>
                 <div className="space-y-4">
-                    <p className="font-manrope text-lg text-secondary md:text-4xl">
+                    <p className="font-manrope text-lg text-secondary md:text-2xl">
                         Much like building LEGO, I enjoy breaking complex problems
                         into smaller, simpler pieces and putting them together to
                         create something meaningful. My approach to programming

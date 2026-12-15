@@ -7,7 +7,8 @@ import {
     Feature, 
     TechStack, 
     Certificate,
-    BackgroundInfo
+    BackgroundInfo,
+    PaperDetails
 } from './types';
 
 import { 
@@ -373,3 +374,31 @@ export const PROFESSIONAL_DETAILS: BackgroundInfo[] = [
         ]
     }
 ];
+
+
+export const PAPERS: PaperDetails[] = [
+    {
+        title: 'Smart Gate: An Edge-Based Facial Recognition System Using LS-Face',
+        authors: ['John Roland L. Octavio', 'Kyle Yuan Y. Uy', 'Andrew P. Eroyla', 'Weon Geun Oh'],
+        context: 'International Workshop on Frontiers of Computer Vision (IW-FCV)',
+        year: 2026,
+        abstract: `Edge computing enables data processing close to the source, reducing dependence on remote computing resources and supporting low-latency applica-tions. For edge-based facial recognition, performing face detection, feature ex-traction, and recognition directly on the edge device can reduce data transmission requirements and support privacy-preserving processing. However, resource-constrained edge devices require facial recognition approaches that balance com-putational efficiency and recognition robustness. This study deploys LS-Face, a hybrid facial recognition pipeline combining lightweight LBPH recognition with SFace-based escalation, on a Raspberry Pi 5. A unified La Salle Feature Database containing original, augmented, and real-world facial samples was constructed, comprising 36 identities and 12,005 successfully enrolled images, with each im-age represented by both LBPH and SFace features. Independence testing was used to establish the decision thresholds governing the LS-Face cascade, while held-out evaluation was used to assess recognition behavior and complementarity between the two recognition stages. LS-Face achieved an accuracy of 88.36%, matching Direct SFace with 100.00% decision parity, while reducing mean recognition-stage latency from 8.300 ms to 7.015 ms, corresponding to a 15.48% reduction. On the Raspberry Pi 5, the complete inference pipeline achieved a mean latency of 134.85 ms and a processing rate of 6.95 FPS. These results demonstrate the feasibility of deploying LS-Face for local facial recognition on a resource-constrained edge platform while preserving the recognition behavior of the SFace reference. The study provides an implementation and evaluation of LS-Face on Raspberry Pi 5 and establishes a foundation for future optimization and hardware-accelerated edge deployment.`,
+        url: 'https://drive.google.com/file/d/1Zyhvg5h580LvMq4eCBcMULTvsUAAJ9rv/view?usp=sharing'
+    },
+    {
+        title: 'Dermasight: A Web-Based Application for Skin Lesion Analysis Using Deep Learning with LLM-Generated Descriptive Insights',
+        authors: ['John Roland L. Octavio', 'Jul Leo S. Javellana', 'Raean Chrissean R. Tamayo', 'Oscar Gabriel B. La-anan'],
+        context: 'Undergraduate Thesis',
+        year: 2026,
+        abstract: `Skin diseases affect nearly one-third of the global population, and most can be successfully treated if detected early. However, timely dermatological evaluation remains out of reach for many because of limited access to specialists and the lack of reliable, easy-to-understand information. Although artificial intelligence has produced promising models for skin lesion analysis, most remain in experimental environments and are inaccessible to general users. This study aimed to develop Dermasight, a web-based application that lets users assess skin concerns using their own phone camera. The system segments skin lesions, classifies them into ten categories, and generates non-diagnostic descriptions using a large language model. This research is a mixed-method developmental study combining expert interviews, model development, and user evaluation. Two licensed dermatologists in Bacolod City validated the lesion classes and description content, and seventy-one (71) public beta testers evaluated the application. The segmentation model achieved a mean Dice score of 85.02% and mean IoU of 77.06%, showing acceptable overlap with ground-truth masks. The classification model achieved 85.27% accuracy and a macro F1-score of 83.25%, demonstrating the effectiveness of transfer learning for identifying skin conditions across ten categories. Beta testers rated the system "Strongly Agree" on accuracy, usefulness, and user experience, with a mean SUS score of 90.70 (Excellent), indicating high acceptability among intended users. The findings demonstrate the technical feasibility and high user acceptance of Dermasight as a preliminary and non-diagnostic skin lesion analysis application. However, further clinical validation is necessary to establish its reliability and effectiveness in real-world screening scenarios.`,
+        url: 'https://drive.google.com/file/d/10qgOhYzp2F4IY7_n6tC3O4vCTEi9c0gt/view?usp=sharing'
+    },
+    {
+        title: 'Integration of Arduino-Based Automated Irrigation System with Moisture Detector: Interactive Smartphone Application',
+        authors: ['John Roland L. Octavio', 'Timothy James M. Silonga', 'Franznell Jonn T. Bedaure', 'Archie Dane Arielle M. Gemarino', 'Andrei Benedict L. Eusebio'],
+        context: 'Senior High School Capstone',
+        year: 2023,
+        abstract: `Withered crops seen on irrigation systems has always been a major problem in the agricultural field due to loss of moisture content prior to lack of monitoring. To address the said problem, this study aims to construct a model of an automated irrigation system controlled by an interactive smartphone application with the help of Arduino programming to manipulate the water flow, rate, and timing of water application to align with soil absorption and water holding capabilities. The researchers utilized Arduino UNO R3 as the central controller unit of the system, three (3) capacitive soil moisture sensors, solenoid valve, and invented smartphone application to set up the irrigation system and applying the subsurface drip-irrigation technique. During the experimentation, the data was obtained by the information printed on the UI and performance of the system. Then, using the moisture percentage formula, the moisture values were converted into rates with respect to the calibrated threshold values. By utilizing one-way ANOVA, the result showed that there was no significant difference on the deviated values of moisture sensors. The use of Pearson Product Moment Correlation accepted the null hypothesis as there was a strong significant relationship between the distance of the user from the HC-05 Bluetooth module and the response time of the system. As a result, the researchers successfully constructed the Arduino-based irrigation system to address the problem concerning plant deaths due to lack of monitoring.`,
+        url: 'https://drive.google.com/file/d/1K3vwzX-WiXpz8XmCh4ZdNzuv0ZkYv0_p/view?ths=true'
+    }
+]

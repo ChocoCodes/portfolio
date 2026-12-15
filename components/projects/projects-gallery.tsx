@@ -32,6 +32,7 @@ export const ProjectsSection = () => {
     const handlePointerLeave = () => {
         setPreview(null);
     };
+
     return (
         <>
             {preview && createPortal(
@@ -43,7 +44,7 @@ export const ProjectsSection = () => {
                         top: Math.max(8, Math.min(preview.y + 16, window.innerHeight - 152)),
                     }}
                 >
-                    <Image src={preview.src} alt="" fill sizes="256px" className="object-fit" />
+                    <Image src={preview.src} alt="Preview of project" fill sizes="256px" className="object-fit" />
                 </div>,
                 document.body
             )}
@@ -110,7 +111,6 @@ export const ProjectsSection = () => {
                         ))}
                     </ul>
                 </StaggerWrapper>
-                {/* Research papers section */}
             </section>
         </>
     );

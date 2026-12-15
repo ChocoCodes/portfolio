@@ -1,5 +1,5 @@
 import { ProjectsSection } from "@/components/projects/projects-gallery";
-
+import { ResearchPapersSection } from "@/components/projects/research-papers";
 
 export const metadata = {
   title: "Projects",
@@ -9,8 +9,9 @@ export const metadata = {
 
 export default function Projects() {
 	return (
-    <>
-      <ProjectsSection />
-    </>
+    <section className="flex w-full flex-col gap-12 md:gap-16">
+        <ProjectsSection />
+        <ResearchPapersSection />
+    </section>
 	)
 }

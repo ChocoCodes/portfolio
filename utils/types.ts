@@ -56,3 +56,12 @@ export interface BackgroundInfo {
     logoUrl?: string;
     positions: Position[];
 }
+
+export type PaperDetails = {
+    title: string;
+    authors: string[];
+    context: string;
+    year: number;
+    abstract: string;
+    url?: string;
+}
