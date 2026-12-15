@@ -14,7 +14,8 @@ const groups: Group[] = [
     { type: 'language', label: 'languages' },
     { type: 'framework', label: 'frameworks' },
     { type: 'database', label: 'databases' },
-    { type: 'tool', label: 'tools & platforms' },
+    { type: 'tool', label: 'platforms' },
+    { type: 'ai & data science', label: 'ai' },
 ]
 
 export const TechStackSection = () => {

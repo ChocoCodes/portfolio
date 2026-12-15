@@ -23,7 +23,18 @@ import {
     SiPython,
     SiArduino,
     SiPhp,
-    SiLaravel
+    SiLaravel,
+    SiGooglecloud,
+    SiNumpy,
+    SiTensorflow,
+    SiVercel,
+    SiOnnx,
+    SiGooglegemini,
+    SiKeras,
+    SiFastapi,
+    SiPostgresql,
+    SiGit,
+    SiFlask 
 } from "react-icons/si";
 
 export const NAV_ITEMS = [
@@ -39,15 +50,25 @@ export const TECH_STACK: TechStack[] = [
     { icon: SiTypescript, name: 'TypeScript', type: "language" },
     { icon: SiJavascript, name: 'JavaScript', type: "language" },
     { icon: SiHtml5, name: 'HTML5', type: "language" },
-    { icon: SiTailwindcss, name: 'Tailwind', type: "framework" },
+    { icon: SiFlask, name: 'Flask', type: "framework" },
+    { icon: SiTailwindcss, name: 'Tailwind CSS', type: "framework" },
+    { icon: SiFastapi, name: 'FastAPI', type: "framework" },
     { icon: SiMysql, name: 'MySQL', type: "database" },
+    { icon: SiPostgresql, name: 'PosgreSQL', type: "database" },
     { icon: SiSupabase, name: 'Supabase', type: "tool" },
     { icon: BiLogoFirebase, name: 'Firebase', type: "database" },
     { icon: SiPython, name: 'Python', type: "language" },
     { icon: SiArduino, name: 'Arduino', type: "tool" },
     { icon: SiPhp, name: 'PHP', type: "language" },
     { icon: SiLaravel, name: 'Laravel', type: "framework" },
-
+    { icon: SiGooglecloud, name: 'Google Cloud Platform', type: 'tool' },
+    { icon: SiGit, name: 'Git', type: 'tool' },
+    { icon: SiNumpy, name: 'Numpy', type: 'ai & data science' },
+    { icon: SiTensorflow, name: 'Tensorflow', type: 'ai & data science' },
+    { icon: SiKeras, name: 'Keras', type: 'ai & data science' },
+    { icon: SiVercel, name: 'Vercel', type: 'tool' },
+    { icon: SiOnnx, name: 'ONNX Runtime', type: 'ai & data science' },
+    { icon: SiGooglegemini, name: 'Gemini AI', type: 'ai & data science' },
 ]
 
 export const SOCIALS = [
@@ -59,13 +80,28 @@ export const SOCIALS = [
 
 export const PROJECTS: Project[] = [
     { 
+        name: 'Dermasight', 
+        description: 'A Web-based Skin Lesion Analysis Platform that uses CNN for skin lesion segmentation and classification and LLM for plain language explanation.', 
+        category: 'applied computer vision',
+        githubLink: 'https://github.com/ChocoCodes/dermasight-frontend',
+        demoLink: 'https://dermasight.xyz',
+        isFeatured: true,
+        imgPath: '/img/projects/dermasight.png',
+        tags: [
+            ...TECH_STACK.filter(t => (
+                ['Next.js', 'Google Cloud Platform', 'Gemini AI', 'FastAPI', 'ONNX Runtime', 'Vercel'].includes(t.name)
+            ))
+        ] 
+    },
+    { 
         name: 'eSkolar', 
         description: 'Proof-of-Concept Centralized Scholarship Management Platform.', 
+        category: 'scholarship matching platform',
         githubLink: 'https://github.com/ChocoCodes/eskolar', 
         demoLink: 'https://drive.google.com/file/d/1QrwFCAgyd5lCa1kblCC9X1f-2Bm_GMco/view?usp=sharing', 
         isFeatured: true,
         competition: 'NextGenPH',
-        imgPath: '/img/projects/eSkolar-login.png',
+        imgPath: '/img/projects/eSkolar.png',
         tags: [
             ...TECH_STACK.filter(t => (
                 ['Next.js', 'TypeScript', 'Supabase'].includes(t.name)
@@ -76,7 +112,8 @@ export const PROJECTS: Project[] = [
     },
     { 
         name: 'Kinot', 
-        description: 'Expense Tracking System for Harvard: CS50x.', 
+        description: 'A personal finance management application for tracking income, expenses, transactions, and savings goals.', 
+        category: 'web application',
         githubLink: 'https://github.com/ChocoCodes/kinot', 
         demoLink: 'https://www.youtube.com/watch?v=rR93CpdobmA',
         imgPath: '/img/projects/kinot.png',
@@ -90,6 +127,7 @@ export const PROJECTS: Project[] = [
     { 
         name: 'Bantala', 
         description: 'Community-Powered Web Application with RAG.',
+        category: 'volcanic preparedness platform',
         githubLink: 'https://github.com/ChocoCodes/solcha-bb', 
         demoLink: 'https://www.youtube.com/watch?v=EcPemPmNJa8',
         isFeatured: true,
@@ -101,19 +139,20 @@ export const PROJECTS: Project[] = [
     },
     { 
         name: 'RVS Dental', 
-        description: 'Patient Records and Appointments Management System.',
+        description: 'A dental clinic management system built for a local clinic in Bacolod City to organize patient records and schedule appointments.',
+        category: 'web application',
         githubLink: 'https://github.com/ChocoCodes/rvs-dental', 
         demoLink: 'https://drive.google.com/file/d/1Lb4phBVMrkMTJINqEg1nGVSGsVpiLCPc/view?usp=sharing',
         competition: 'Google APAC Solution Challenge 2025',
-        imgPath: '/img/projects/rvs-dental.png',
-        isFeatured: true,
+        imgPath: '/img/projects/rvs.png',
         tags: TECH_STACK.filter(t => (
-            ['Laravel', 'TailwindCSS', 'MySQL'].includes(t.name)
+            ['Laravel', 'Tailwind CSS', 'MySQL'].includes(t.name)
         ))
     },
     { 
         name: 'Nixar POS', 
-        description: 'Point of Sale (POS) system for Nixar Auto Glass & Car Tint.', 
+        description: 'A point-of-sale system built for an automotive glass and tint shop in Bacolod City to manage sales, inventory, suppliers, and reporting.', 
+        category: 'web application',
         githubLink: 'https://github.com/ChocoCodes/nixar-pos', 
         demoLink: 'https://drive.google.com/file/d/1WrP2BQSUlMnlElFJBkaaJfB0jaCJPhhL/view?usp=sharing', 
         imgPath: '/img/projects/nixar-pos.png',
@@ -123,7 +162,8 @@ export const PROJECTS: Project[] = [
     },
     { 
         name: 'MatrixLab', 
-        description: 'Simple Matrix Arithmetic calculator.', 
+        description: 'A web-based calculator for performing basic matrix arithmetic operations.', 
+        category: 'website',
         githubLink: 'https://github.com/ChocoCodes/matrix-lab',
         demoLink: 'https://matrix-lab-sigma.vercel.app/',
         imgPath: '/img/projects/matrixlab.png',
@@ -134,20 +174,10 @@ export const PROJECTS: Project[] = [
             "CSS"
         ], 
     },
-    { 
-        name: 'Smart Irrigation System', 
-        description: 'Smartphone-Controlled Irrigation System using HC05 bluetooth module.', 
-        githubLink: 'https://github.com/ChocoCodes/automated-irrigation-system',
-        imgPath: '/img/projects/smartphone.png',
-        tags: [
-            TECH_STACK.find(t => t.name === 'Arduino')!,
-            "MIT App Inventor",
-            "IoT"
-        ] 
-    },
     {
         name: 'Scientia Aeternum',
-        description: 'Curated reflections and key takeaways from the STS course.',
+        description: 'An educational web page showcasing reflections and learning insights from the Science, Technology, and Society course. ',
+        category: 'webpage',
         githubLink: 'https://github.com/ChocoCodes/scientia-aeternum',
         demoLink: 'https://scientia-aeternum.vercel.app',
         imgPath: '/img/projects/aeternum.png',
@@ -190,7 +220,7 @@ export const CERTS: Certificate[] = [
         title: 'Harvard CS50x: Introduction to CS', 
         path: '/img/certificates/cs50x-2025.png', 
         id: 'b2d6aa5d-aed9-4535-8b9a-ef829c201d66',
-        obtainedOn: 'Nov 26, 2025'
+        obtainedOn: 'Nov 2025'
     },
     { 
         title: 'APAC Solution Challenge 2025', 

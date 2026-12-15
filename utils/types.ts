@@ -6,6 +6,7 @@ export type Background = "experience" | "education";
 export type Project = {
     name: string;
     description: string;
+    category: string;
     githubLink?: string;
     demoLink?: string;
     imgPath?: string;
@@ -25,7 +26,7 @@ export type Feature = {
 export type TechStack = {
     icon: IconType;
     name: string;
-    type: "language" | "tool" | "database" | "framework"; 
+    type: "language" | "tool" | "database" | "framework" | 'ai & data science'; 
 }
 
 export type Certificate = {
