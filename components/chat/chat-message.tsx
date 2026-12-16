@@ -36,7 +36,7 @@ export const ChatMessage = ({ sender, messages, isTyping }: ChatMessageProps) =>
             )}
             <div 
                 className={clsx(
-                    'max-w-4/5 rounded-sm p-2 flex flex-col gap-1',
+                    'max-w-9/10 rounded-sm p-2 flex flex-col gap-1',
                     { 
                         'text-default': sender == 'John O.',
                         'bg-accent text-background': sender !== "John O."

@@ -45,7 +45,7 @@ export async function POST (req: NextRequest) {
 
         const result = streamText({
             model: gemini('gemini-3.5-flash-lite'),
-            maxOutputTokens: 300,
+            maxOutputTokens: 1024,
             messages: await convertToModelMessages(messages),
             tools,
             system: `
