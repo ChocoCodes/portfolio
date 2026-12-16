@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { FiArrowUpRight } from 'react-icons/fi';
 import { GrLocationPin } from 'react-icons/gr';
 import { StaggerWrapper } from '../stagger-wrapper';
+import { BrickScene } from '../3d/brick-scene';
 
 export const Hero = () => {
     return (
@@ -26,8 +27,8 @@ export const Hero = () => {
                     </p>
                 </div>
                 {/* LEGO Brick Render */}
-                <div className="grid aspect-10/9 w-full place-items-center bg-secondary/30 p-4 text-center text-sm text-default">
-                    LEGO brick container
+                <div className="aspect-10/9 w-full">
+                    <BrickScene />
                 </div>
             </div>
             {/* Quick Links */}
