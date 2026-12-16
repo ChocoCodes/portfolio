@@ -90,11 +90,9 @@ export const PROJECTS: Project[] = [
         demoLink: 'https://dermasight.xyz',
         isFeatured: true,
         imgPath: '/img/projects/dermasight.png',
-        tags: [
-            ...TECH_STACK.filter(t => (
+        tags: TECH_STACK.filter(t => (
                 ['Next.js', 'Google Cloud Platform', 'Gemini AI', 'FastAPI', 'ONNX Runtime', 'Vercel', 'Docker'].includes(t.name)
-            ))
-        ],
+        )),
         highlights: [
             'Fine-tuned ResNet50V2 across 10 skin lesion categories, achieving 85.27% accuracy and 83.25% macro F1 on an independent test set of 224 images.',
             'Built a two-stage U-Net and ResNet50V2 inference pipeline in FastAPI and reduced model size from 300 MB to 90 MB using ONNX.',
@@ -130,12 +128,9 @@ export const PROJECTS: Project[] = [
         githubLink: 'https://github.com/ChocoCodes/kinot', 
         demoLink: 'https://www.youtube.com/watch?v=rR93CpdobmA',
         imgPath: '/img/projects/kinot.png',
-        tags: [
-            ...TECH_STACK.filter(t => (
-                ['React', 'TypeScript', 'Python'].includes(t.name)
-            )),
-            "Flask",
-        ] 
+        tags: TECH_STACK.filter(t => (
+            ['React', 'TypeScript', 'Python', 'Flask'].includes(t.name)
+        )),
     },
     { 
         name: 'Bantala', 

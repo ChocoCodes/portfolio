@@ -50,7 +50,12 @@ export const ChatMessage = ({ sender, messages, isTyping }: ChatMessageProps) =>
                                 return (
                                     <div 
                                         key={ index }
-                                        className='text-sm prose prose-sm max-w-none'
+                                        className="min-w-0 space-y-2 text-sm leading-relaxed wrap-anywhere
+                                            [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-5 [&_ol]:pl-5
+                                            [&_li+li]:mt-1 [&_a]:underline
+                                            [&_h1]:font-semibold [&_h2]:font-semibold [&_h3]:font-semibold
+                                            [&_pre]:overflow-x-auto [&_pre]:rounded-md [&_pre]:bg-default/5 [&_pre]:p-2
+                                            [&_code]:font-mono"
                                     >
                                         <ReactMarkdown>
                                             { part.text }

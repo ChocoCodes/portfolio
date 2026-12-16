@@ -36,6 +36,7 @@ export const ChatInput = ({ onSend, status }: ChatInputProps ) => {
     }, []);
 
     const isStreaming = status === "streaming" || status === "submitted";
+    const isSendDisabled = isStreaming || query.trim().length === 0;
 
     const handleSend = () => {
         if (query.trim().length == 0 || isStreaming) return;
@@ -72,9 +73,11 @@ export const ChatInput = ({ onSend, status }: ChatInputProps ) => {
                     placeholder={ placeholder }
                 />
                 <button 
-                    className={`${isStreaming ? 'bg-accent/85' : ''} text-background w-12 h-10 bg-accent text-xl p-2 rounded-lg hover:bg-accent-dark hover:cursor-pointer flex items-center justify-center`}
+                    type='button'
+                    aria-label="Send message"
+                    className="flex h-10 w-12 items-center justify-center rounded-lg bg-accent p-2 text-xl text-background enabled:cursor-pointer enabled:hover:bg-accent-dark disabled:cursor-not-allowed disabled:opacity-50"
                     onClick={ handleSend }
-                    disabled={ isStreaming }
+                    disabled={ isSendDisabled }
                 >
                     { isStreaming ? <AiOutlineLoading3Quarters className='animate-spin' /> : <IoIosSend /> }
                 </button>
