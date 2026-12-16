@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { FiArrowUpRight } from 'react-icons/fi';
 import { StaggerWrapper } from '../stagger-wrapper';
 
@@ -16,11 +17,17 @@ export const AboutPreview = () => {
                     a snippet of <span className="text-accent">me.</span>
                 </h2>
             </StaggerWrapper>
-            <StaggerWrapper delay={0.25} className="grid items-start gap-5 md:grid-cols-[1fr_3fr] md:gap-6">
-                <div className="grid aspect-square w-full place-items-center bg-secondary/15 text-center font-sora text-sm text-default">
-                    LEGO brick container
+            <StaggerWrapper delay={0.25} className="grid items-start gap-4 md:grid-cols-[8rem_minmax(0,1fr)] md:gap-6">
+                <div className="relative size-24 overflow-hidden rounded-lg md:size-32">
+                    <Image
+                        src="/img/profile-octavio.jpg"
+                        alt="Portrait of John Roland Octavio"
+                        fill
+                        sizes="(min-width: 768px) 128px, 96px"
+                        className="object-cover object-center"
+                    />
                 </div>
-                <div className="space-y-4">
+                <div className="space-y-2">
                     <p className="font-manrope text-lg text-secondary md:text-2xl">
                         Much like building LEGO, I enjoy breaking complex problems
                         into smaller, simpler pieces and putting them together to

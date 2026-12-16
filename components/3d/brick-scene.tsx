@@ -299,7 +299,7 @@ export const BrickScene = () => {
                     )}
                 </Suspense>
             </Canvas>
-            <div className="absolute bottom-4 left-4 flex items-center gap-2">
+            <div className="absolute inset-x-4 bottom-4 flex flex-wrap items-center gap-x-3 gap-y-2">
                 <button
                     type="button"
                     aria-label="Add brick"
@@ -318,6 +318,9 @@ export const BrickScene = () => {
                 >
                     <FiCornerUpLeft aria-hidden="true" className="size-5" />
                 </button>
+                <p className="italic font-manrope text-sm leading-snug text-secondary">
+                    Inspired by LEGO set 4000044. Six bricks, nearly a billion ways to build.
+                </p>
             </div>
         </div>
     )
