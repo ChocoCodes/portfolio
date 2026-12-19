@@ -12,8 +12,8 @@ export const Introduction = () => {
                 about <span className="text-accent">jhong.</span>
             </h1>
             <p className="font-manrope text-xl">
-                I'm a fourth-year Computer Science student aspiring to become a Software Engineer. Ironically, I used to dislike programming in junior high school and spent most of my time in the computer lab enjoying the air conditioning. That changed in Grade 12 when I built an IoT system for our capstone project.
-                Throughout college, I've developed my technical and leadership skills as Chief Technology Officer and Web Development Lead, exploring modern web technologies and leading collaborative initiatives. Much like building LEGO, I approach programming by breaking complex problems into simpler pieces, guided by simplicity, practicality, and algorithmic thinking.
+                I&apos;m a fourth-year Computer Science student aspiring to become a Software Engineer. Ironically, I used to dislike programming in junior high school and spent most of my time in the computer lab enjoying the air conditioning. That changed in Grade 12 when I built an IoT system for our capstone project.
+                Throughout college, I&apos;ve developed my technical and leadership skills as Chief Technology Officer and Web Development Lead, exploring modern web technologies and leading collaborative initiatives. Much like building LEGO, I approach programming by breaking complex problems into simpler pieces, guided by simplicity, practicality, and algorithmic thinking.
             </p>
         </StaggerWrapper>
     )

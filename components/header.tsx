@@ -1,10 +1,9 @@
 'use client';
 
+import dynamic from 'next/dynamic';
 import { useState } from 'react';
 import Link from 'next/link';
-import { BsChatLeft } from 'react-icons/bs';
-import { ChatPanel } from '@/components/chat/chat-panel';
-import { RxHamburgerMenu } from "react-icons/rx";
+import { FiMessageSquare, FiMenu } from 'react-icons/fi';
 import { motion } from 'motion/react';
 import { usePathname } from 'next/navigation';
 import { NAV_ITEMS } from '@/utils/contents';
@@ -21,6 +20,15 @@ interface NavBarProps {
     animate?: string | boolean;
     onNavigate?: () => void;
 }
+
+const ChatPanel = dynamic(
+    () => import('@/components/chat/chat-panel')
+          .then(mod => mod.ChatPanel),
+    {
+        ssr: false,
+        loading: () => null
+    }
+)
 
 const NavBar = ({ 
     navClass = '', 
@@ -63,7 +71,12 @@ const NavBar = ({
 export const Header = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const [isChatOpen, setIsChatOpen] = useState(false);
-    const currentPath = usePathname();
+    const [hasOpenedChat, setHasOpenedChat] = useState(false);
+
+    const openChat = () => {
+        setHasOpenedChat(true);
+        setIsChatOpen(true);
+    }
 
     return (
         <header 
@@ -91,10 +104,10 @@ export const Header = () => {
                     <button 
                         type="button"
                         aria-expanded={isChatOpen}
-                        onClick={() => setIsChatOpen(open => !open)}
+                        onClick={openChat}
                         className='inline-flex items-center gap-2 rounded-lg bg-accent px-3 py-2 text-xs text-white hover:bg-accent-dark sm:text-sm hover:cursor-pointer'
                     >
-                        <BsChatLeft aria-hidden="true" />
+                        <FiMessageSquare aria-hidden="true" />
                         <span>ask my assistant</span>
                     </button>
                     <button 
@@ -105,7 +118,7 @@ export const Header = () => {
                         aria-controls='mobile-navigation'
                         onClick={() => setIsMenuOpen(open => !open)}
                     >
-                        <RxHamburgerMenu aria-hidden="true" />
+                        <FiMenu aria-hidden="true" />
                     </button>
                 </div>
             </motion.div>
@@ -119,7 +132,9 @@ export const Header = () => {
                     onNavigate={() => setIsMenuOpen(false)}
                 />
             </div>
-            <ChatPanel open={isChatOpen} onClose={() => setIsChatOpen(false)} />
+           {hasOpenedChat && (
+                <ChatPanel open={isChatOpen} onClose={() => setIsChatOpen(false)} />
+           )}
         </header>
     );
 }

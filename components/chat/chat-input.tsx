@@ -1,9 +1,8 @@
 "use client";
 
 import { useState, useEffect } from 'react';
-import { IoIosSend } from "react-icons/io";
+import { FiSend, FiLoader } from "react-icons/fi";
 import { ChatStatus } from 'ai';
-import { AiOutlineLoading3Quarters } from "react-icons/ai";
 
 interface ChatInputProps {
     onSend: (message: string) => void;
@@ -79,7 +78,7 @@ export const ChatInput = ({ onSend, status }: ChatInputProps ) => {
                     onClick={ handleSend }
                     disabled={ isSendDisabled }
                 >
-                    { isStreaming ? <AiOutlineLoading3Quarters className='animate-spin' /> : <IoIosSend /> }
+                    { isStreaming ? <FiLoader className='animate-spin' /> : <FiSend /> }
                 </button>
             </div>
             <div className="flex justify-between text-xs text-secondary items-center">

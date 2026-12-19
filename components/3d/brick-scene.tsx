@@ -172,8 +172,16 @@ export const BrickScene = () => {
             }}
         >
             <Canvas
-                camera={{ position: [105, 120, 145], fov: 42 }}
-                frameloop='demand'
+                camera={{
+                    position: [105, 120, 145],
+                    fov: 42,
+                }}
+                frameloop="demand"
+                dpr={[1, 1.5]}
+                gl={{
+                    antialias: true,
+                    alpha: true,
+                }}
             >
                 <hemisphereLight args={['#fff7ef', '#9aa8bf', 1.1]} />
                 <directionalLight position={[6, 10, 5]} intensity={2} />

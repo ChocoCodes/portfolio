@@ -1,10 +1,18 @@
-"use client";
+'use client';
 
+import dynamic from 'next/dynamic';
 import Link from 'next/link';
-import { FiArrowUpRight } from 'react-icons/fi';
-import { GrLocationPin } from 'react-icons/gr';
+import { FiArrowUpRight, FiMapPin } from 'react-icons/fi';
 import { StaggerWrapper } from '../stagger-wrapper';
-import { BrickScene } from '../3d/brick-scene';
+// import { BrickScene } from '../3d/brick-scene';
+
+const BrickScene = dynamic(
+    () => import('../3d/brick-scene').then(mod => mod.BrickScene),
+    {
+        ssr: false,
+        loading: () => null,
+    }
+);
 
 export const Hero = () => {
     return (
@@ -16,7 +24,7 @@ export const Hero = () => {
                 {/* Hero Text */}
                 <div className="space-y-4">
                     <p className="flex items-center gap-2 text-lg text-accent">
-                        <GrLocationPin aria-hidden='true' />
+                        <FiMapPin aria-hidden='true' />
                         based in bacolod, philippines
                     </p>
                     <p className="max-w-[15ch] text-3xl leading-tight text-default sm:text-4xl lg:text-6xl">

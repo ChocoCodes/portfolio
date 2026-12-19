@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from 'react';
 import { ProjectTag } from '@/utils/types';
 import Image from 'next/image';
 import { Tag } from '../_components';
@@ -24,7 +23,6 @@ export const ProjectCard = ({
     githubLink,
     demoLink,
     imgPath = "",
-    competition,
     highlights = [],
     tags,
     showDetails = false

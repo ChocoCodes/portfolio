@@ -1,7 +1,7 @@
-import { IoLogoGithub } from "react-icons/io";
-import { HiOutlineExternalLink } from "react-icons/hi";
+import { SiGithub } from "react-icons/si";
+import { FiExternalLink } from "react-icons/fi";
 import Link from 'next/link';
-import { IconType } from "react-icons";
+import type { IconType } from "react-icons";
 
 type IconKeys = keyof typeof ICONS;
 
@@ -11,8 +11,8 @@ interface ExternalLinkProps {
 };
 
 const ICONS = {
-    github: IoLogoGithub,
-    external: HiOutlineExternalLink
+    github: SiGithub,
+    external: FiExternalLink
 };
 
 export const ExternalLink = ({ href, icon }: ExternalLinkProps) => {

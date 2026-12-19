@@ -1,10 +1,6 @@
-import { IoMail } from "react-icons/io5";
-import { FaLinkedinIn } from "react-icons/fa6";
-import { IoLogoGithub } from "react-icons/io";
-import { BiLogoFirebase } from "react-icons/bi";
+import { FiMail } from "react-icons/fi";
 import { 
     Project, 
-    Feature, 
     TechStack, 
     Certificate,
     BackgroundInfo,
@@ -36,7 +32,10 @@ import {
     SiPostgresql,
     SiGit,
     SiFlask,
-    SiDocker
+    SiDocker,
+    SiGithub,
+    SiLinkedin,
+    SiFirebase
 } from "react-icons/si";
 
 export const NAV_ITEMS = [
@@ -58,7 +57,7 @@ export const TECH_STACK: TechStack[] = [
     { icon: SiMysql, name: 'MySQL', type: "database" },
     { icon: SiPostgresql, name: 'PosgreSQL', type: "database" },
     { icon: SiSupabase, name: 'Supabase', type: "tool" },
-    { icon: BiLogoFirebase, name: 'Firebase', type: "database" },
+    { icon: SiFirebase, name: 'Firebase', type: "database" },
     { icon: SiPython, name: 'Python', type: "language" },
     { icon: SiArduino, name: 'Arduino', type: "tool" },
     { icon: SiPhp, name: 'PHP', type: "language" },
@@ -75,9 +74,9 @@ export const TECH_STACK: TechStack[] = [
 ]
 
 export const SOCIALS = [
-    { name: 'Email', link: 'mailto:johnrlnd1704@gmail.com?subject=Inquiry%20From%20Porfolio', icon: IoMail, contact: 'johnrlnd1704@gmail.com' },
-    { name: 'Github', link: 'https://github.com/ChocoCodes', icon: IoLogoGithub, contact: 'ChocoCodes' },
-    { name: 'LinkedIn', link: 'https://www.linkedin.com/in/johnrlnd', icon: FaLinkedinIn, contact: 'John Roland Octavio' },
+    { name: 'Email', link: 'mailto:johnrlnd1704@gmail.com?subject=Inquiry%20From%20Porfolio', icon: FiMail, contact: 'johnrlnd1704@gmail.com' },
+    { name: 'Github', link: 'https://github.com/ChocoCodes', icon: SiGithub, contact: 'ChocoCodes' },
+    { name: 'LinkedIn', link: 'https://www.linkedin.com/in/johnrlnd', icon: SiLinkedin, contact: 'John Roland Octavio' },
     { name: 'Discord', link: 'https://discord.com/users/335627275821252608', icon: SiDiscord, contact: 'ambasingh404' }
 ];
 
@@ -204,23 +203,6 @@ export const PROJECTS: Project[] = [
 ];
 
 export const FEATURED_PROJECTS = PROJECTS.filter(project => project.isFeatured).slice(0, 3);
-
-export const FEATURES: Feature[] = [
-    { 
-        achievement: 'National Finalist', 
-        competition: 'NextGenPH', 
-        organizer: 'Development Academy of the Philippines', 
-        featureLink: 'https://youtu.be/5QVBBuQlCVs',
-        title: 'eSkolar: AI-Powered Centralized Scholarship Management Platform',
-    },
-    { 
-        achievement: 'Participant', 
-        competition: 'Google APAC Solution Challenge 2025', 
-        organizer: 'Hack2Skill',
-        featureLink: 'https://www.youtube.com/watch?v=EcPemPmNJa8',
-        title: 'Bantala: Community-Powered Disaster Web Application'
-    }
-]
 
 export const CERTS: Certificate[] = [
     { 

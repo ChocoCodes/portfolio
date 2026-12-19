@@ -1,5 +1,5 @@
 "use client";
-import { IconType } from "react-icons";
+import type { IconType } from "react-icons";
 import { SocialIcon } from "../hero/social-link";
 import { SOCIALS } from "@/utils/contents";
 import { StaggerWrapper } from "../stagger-wrapper";
