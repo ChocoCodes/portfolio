@@ -6,7 +6,7 @@ import { useChat } from '@ai-sdk/react';
 import { motion, Variants } from 'motion/react';
 import Image from 'next/image';
 import { FiMinimize2 } from "react-icons/fi";
-import { ChatMessage, ChatInput } from '@/components/chat/_components';
+import { ChatMessage, ChatInput, ChatSuggestions } from '@/components/chat/_components';
 
 const chatPanelVariants = {
   closed: { 
@@ -104,6 +104,7 @@ export const ChatPanel = ({ open, onClose }: ChatPanelProps) => {
   }, [messages])
 
   const isStreaming = status === "streaming" || status === "submitted";
+  const hasUserMessages = messages.some(message => message.role === 'user');
 
   return (
     <motion.div
@@ -128,6 +129,10 @@ export const ChatPanel = ({ open, onClose }: ChatPanelProps) => {
 
           return <ChatMessage key={ message.id } sender={ message.role === 'assistant' ? "John O." : "me" } messages={ message } />
         })}
+
+        {!hasUserMessages && !isStreaming && (
+            <ChatSuggestions onSelect={ handleSubmit } />
+        )}
 
         {isStreaming && (
           <ChatMessage 

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { FiSend, FiLoader } from "react-icons/fi";
 import { ChatStatus } from 'ai';
 
@@ -9,50 +9,24 @@ interface ChatInputProps {
     status: ChatStatus;
 }
 
-const PLACEHOLDERS = [
-    "What projects have you built?",
-    "Can you tell me about yourself?",
-    "What technologies do you work with?"
-];
-
 const MAX_CHAR = 500;
-const N_SECS = 5;
 
 export const ChatInput = ({ onSend, status }: ChatInputProps ) => {
     const [query, setQuery] = useState("");
-    const [placeholder, setPlaceholder] = useState(PLACEHOLDERS[0]);
-
-    // Displaying autofill questions in placeholders
-    useEffect(() => {
-        const interval = setInterval(() => {
-            setPlaceholder(prev => {
-                const rem = PLACEHOLDERS.filter(p => p !== prev);
-                return rem[Math.floor(Math.random() * rem.length)];
-            })
-        }, N_SECS * 1000);
-
-        return () => clearInterval(interval);
-    }, []);
 
     const isStreaming = status === "streaming" || status === "submitted";
     const isSendDisabled = isStreaming || query.trim().length === 0;
 
     const handleSend = () => {
-        if (query.trim().length == 0 || isStreaming) return;
+        if (isSendDisabled) return;
 
-        onSend(query);
+        onSend(query.trim());
         setQuery("");
 
     }
 
-    // Manage Tab autocomplete and manual send (Enter)
     const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
-        if (e.key === 'Tab' && query.length == 0) {
-            e.preventDefault();
-            setQuery(placeholder);
-        }
-        
-        if (e.key === 'Enter' && query.length > 0 && !isStreaming) {
+        if (e.key === 'Enter' && !e.nativeEvent.isComposing) {
             handleSend();
         }
     }
@@ -64,12 +38,12 @@ export const ChatInput = ({ onSend, status }: ChatInputProps ) => {
                     type="text" 
                     name="query" 
                     id="query"  
-                    value={ query || "" }
+                    value={ query }
                     maxLength={ MAX_CHAR }
                     onChange={ e => setQuery(e.target.value) }
                     onKeyDown={ handleKeyDown }
                     className='w-full placeholder-secondary text-default border-secondary/40 border-b p-1 focus:border-secondary focus:outline-none text-sm'
-                    placeholder={ placeholder }
+                    placeholder="Ask me anything about John..."
                 />
                 <button 
                     type='button'
@@ -82,15 +56,8 @@ export const ChatInput = ({ onSend, status }: ChatInputProps ) => {
                 </button>
             </div>
             <div className="flex justify-between text-xs text-secondary items-center">
-                <p className="px-1">
-                    { query.length == 0 ? ( 
-                            <span>Press <kbd className='py-0.5 px-1 bg-accent text-background rounded mx-1'>Tab</kbd> to autofill questions.</span>
-                        ) 
-                        : 
-                        "Ask and you shall receive."
-                    }
-                </p>
-                <p>{ query.length } / { MAX_CHAR }</p>
+                <p>AI responses may contain mistakes.</p>
+                <p>{query.length} / {MAX_CHAR}</p>
             </div>
         </div>
     )

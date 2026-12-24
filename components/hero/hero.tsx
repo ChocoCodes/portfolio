@@ -46,7 +46,7 @@ export const Hero = () => {
                 </h1>
                 <div className="flex flex-wrap gap-x-5 gap-y-2 sm:flex-col text-3xl sm:items-end">
                     <Link href='/projects' className='group inline-flex items-center gap-2 hover:text-accent'>
-                        my works <FiArrowUpRight aria-hidden='true' className='className="motion-safe:transition-transform motion-safe:duration-200 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5 motion-safe:group-focus-visible:translate-x-0.5 motion-safe:group-focus-visible:-translate-y-0.5' />
+                        my works <FiArrowUpRight aria-hidden='true' className="motion-safe:transition-transform motion-safe:duration-200 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5 motion-safe:group-focus-visible:translate-x-0.5 motion-safe:group-focus-visible:-translate-y-0.5" />
                     </Link>
                     <a 
                         href="https://drive.google.com/file/d/12EbIlUpfu2aTAmbET2aNv7Bkwe7JloAr/view?usp=sharing"
@@ -54,7 +54,7 @@ export const Hero = () => {
                         rel='noopener noreferrer'
                         className='group inline-flex items-center gap-2 hover:text-accent'
                     >
-                        resume <FiArrowUpRight aria-hidden='true' className='className="motion-safe:transition-transform motion-safe:duration-200 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5 motion-safe:group-focus-visible:translate-x-0.5 motion-safe:group-focus-visible:-translate-y-0.5' />
+                        resume <FiArrowUpRight aria-hidden='true' className="motion-safe:transition-transform motion-safe:duration-200 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5 motion-safe:group-focus-visible:translate-x-0.5 motion-safe:group-focus-visible:-translate-y-0.5" />
                     </a>
                 </div>
             </div>
