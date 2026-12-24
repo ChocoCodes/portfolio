@@ -155,7 +155,6 @@ export const PROJECTS: Project[] = [
         category: 'web application',
         githubLink: 'https://github.com/ChocoCodes/rvs-dental', 
         demoLink: 'https://drive.google.com/file/d/1Lb4phBVMrkMTJINqEg1nGVSGsVpiLCPc/view?usp=sharing',
-        competition: 'Google APAC Solution Challenge 2025',
         imgPath: '/img/projects/rvs.png',
         tags: TECH_STACK.filter(t => (
             ['Laravel', 'Tailwind CSS', 'MySQL'].includes(t.name)
