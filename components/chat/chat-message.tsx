@@ -28,6 +28,7 @@ export const ChatMessage = ({ sender, messages, isTyping }: ChatMessageProps) =>
                             src="/img/profile-octavio.jpg" 
                             className="object-cover rounded-full" 
                             alt="Image of John Octavio" 
+                            sizes="28px"
                             fill
                         />
                     </div>

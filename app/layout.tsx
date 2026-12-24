@@ -42,7 +42,7 @@ export default function RootLayout({
         className={`${ sora.variable } ${ manrope.variable } antialiased`}
       >
       <div id='top' className="relative min-h-screen w-full bg-background infinite-dots">
-        <div className="page-container flex min-h-screen flex-col gap-6">
+        <div className="page-container flex min-h-screen flex-col md:gap-6">
           <Header />
           <main className="flex flex-1 flex-col">
             { children }

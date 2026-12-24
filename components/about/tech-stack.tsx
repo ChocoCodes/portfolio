@@ -29,7 +29,7 @@ export const TechStackSection = () => {
                     <h2 id="tech-stack-heading" className="font-sora text-3xl text-default md:text-5xl">
                         what i <span className="text-accent">work</span> with.
                     </h2>
-                    <p className="font-manrope text-base text-secondary md:text-xl">
+                    <p className="font-manrope text-sm text-secondary md:text-xl">
                         My go-to stack for developing personal, academic, and experimental projects.
                     </p>
                 </div>

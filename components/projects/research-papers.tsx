@@ -55,7 +55,7 @@ const AbstractDisclosure = ({ abstract }: { abstract: string }) => {
 
 export const ResearchPapersSection = () => (
     <section aria-labelledby="research-heading">
-        <StaggerWrapper delay={0.55} className="space-y-6">
+        <StaggerWrapper delay={0.55}>
             <h2
                 id="research-heading"
                 className="font-sora text-3xl text-accent md:text-5xl"

@@ -44,7 +44,7 @@ export const ProjectCard = ({
             </div>
             <div className="flex flex-col gap-1 px-1">
                 <div className="flex justify-between items-center">
-                    <p className="text-base md:text-xl font-medium font-sora">{name}</p>
+                    <p className="text-lg md:text-xl font-medium font-sora">{ name }</p>
                     <div className="flex gap-3 items-center">
                         {links.map((link, i) => (
                             link ? (
@@ -53,7 +53,7 @@ export const ProjectCard = ({
                         ))}
                     </div>
                 </div>
-                <p className='font-manrope text-[10px] md:text-sm text-secondary'>{ description }</p>
+                <p className='font-manrope text-sm text-secondary'>{ description }</p>
             </div>
             <div className="flex flex-wrap w-full gap-1 md:gap-2 px-1">
                 {tags && (

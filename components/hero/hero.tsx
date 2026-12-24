@@ -4,7 +4,6 @@ import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import { FiArrowUpRight, FiMapPin } from 'react-icons/fi';
 import { StaggerWrapper } from '../stagger-wrapper';
-// import { BrickScene } from '../3d/brick-scene';
 
 const BrickScene = dynamic(
     () => import('../3d/brick-scene').then(mod => mod.BrickScene),

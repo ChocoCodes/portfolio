@@ -32,7 +32,7 @@ export const ContactLinks = () => {
     return (
         <StaggerWrapper 
             delay={ 0.4 }
-            className="flex flex-col gap-3 items-start"
+            className="w-full flex flex-col gap-3 items-start justify-start"
         >
             {SOCIALS.map((social, i) => (
                 <ContactLink 

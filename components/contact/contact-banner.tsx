@@ -11,6 +11,7 @@ export const ContactBanner = () => {
               <Image 
                 src="/img/profile-octavio.jpg" 
                 alt='Image of John Roland Octavio' 
+                sizes="48px"
                 fill
                 className='object-cover rounded-md'
               />

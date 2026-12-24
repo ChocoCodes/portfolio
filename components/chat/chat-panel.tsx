@@ -44,6 +44,7 @@ const ChatHeader = ({ onClose }: ChatPanelProps) => {
               alt='Image of John Roland Octavio' 
               fill
               className='object-cover rounded-full'
+              sizes="(min-width: 768px) 40px, 32px"
             />
           </div>
           <div className="flex flex-col">

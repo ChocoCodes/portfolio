@@ -41,7 +41,7 @@ export const TabContent = ({ currentTab }: TabContentProps) => {
     const items = PROFESSIONAL_DETAILS.filter(item => item.domain === currentTab);
 
     return (
-        <ul className="divide-y divide-secondary/30 pt-4 md:pt-6">
+        <ul className="divide-y divide-secondary/30 md:pt-4">
             {items.map(item => (
                 <li
                     key={item.organization}
@@ -115,7 +115,7 @@ export const Tabs = () => {
     return (
         <section aria-labelledby="background-heading" className="w-full">
             <StaggerWrapper delay={0.3}>
-                <div className="flex flex-col gap-2 border-b border-secondary/30 pb-3 sm:flex-row sm:items-end sm:justify-between">
+                <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
                     <h2
                         id="background-heading"
                         className="font-sora text-3xl text-default md:text-5xl"

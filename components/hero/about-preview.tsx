@@ -27,8 +27,8 @@ export const AboutPreview = () => {
                         className="object-cover object-center"
                     />
                 </div>
-                <div className="space-y-2">
-                    <p className="font-manrope text-lg text-secondary md:text-2xl">
+                <div className="space-y-4 md:space-y-2">
+                    <p className="font-manrope text-secondary md:text-2xl">
                         Much like building LEGO, I enjoy breaking complex problems
                         into smaller, simpler pieces and putting them together to
                         create something meaningful. My approach to programming

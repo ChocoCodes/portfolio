@@ -48,7 +48,7 @@ export const ProjectsSection = () => {
                 </div>,
                 document.body
             )}
-            <section aria-labelledby="projects-heading" className="w-full space-y-8 md:space-y-12">
+            <section aria-labelledby="projects-heading" className="w-full space-y-4 md:space-y-12">
                 <StaggerWrapper delay={0.1}>
                     <h1 id="projects-heading" className="font-sora text-3xl text-accent md:text-5xl">
                         projects.

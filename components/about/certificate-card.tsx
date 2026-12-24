@@ -8,6 +8,7 @@ export const CertificateCard = ({ title, path, id, obtainedOn }: Certificate) =>
                 <Image 
                     fill
                     src={ path }
+                    sizes="(min-width: 1312px) 411px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                     alt={`${title} Certificate`}
                     className="object-cover rounded-lg hover:scale-105 transition-transform duration-200"
                 />
